@@ -1,0 +1,30 @@
+{
+  "version": "2.0",
+  "audio": {
+    "sample_rate": 16000,
+    "chunk_size": 512,
+    "volume_threshold": 300,
+    "silence_limit": 1.5,
+    "min_recording_time": 0.8,
+    "device_index": 1
+  },
+  "ai": {
+    "use_ollama": true,
+    "model": "llama2",
+    "fallback_to_rules": true,
+    "max_tokens": 150,
+    "temperature": 0.7,
+    "system_prompt": "You are a helpful meeting assistant. Answer concisely in 1-2 sentences."
+  },
+  "speech": {
+    "engine": "google",
+    "language": "en-US",
+    "timeout": 5
+  },
+  "display": {
+    "position": "bottom-right",
+    "opacity": 0.9,
+    "width": 450,
+    "height": 300
+  }
+}
